@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\waragon\\Desktop\\MoonFlow_Servicio\\MoonflowHangfire\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A99DCA0D-5E4F-41FE-A05C-C52BC58C461E}|MoonflowHangfire\\MoonflowHangfire.csproj|c:\\users\\waragon\\desktop\\moonflow_servicio\\moonflowhangfire\\moonflowhangfire\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A99DCA0D-5E4F-41FE-A05C-C52BC58C461E}|MoonflowHangfire\\MoonflowHangfire.csproj|solutionrelative:moonflowhangfire\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A99DCA0D-5E4F-41FE-A05C-C52BC58C461E}|MoonflowHangfire\\MoonflowHangfire.csproj|c:\\users\\waragon\\desktop\\moonflow_servicio\\moonflowhangfire\\moonflowhangfire\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A99DCA0D-5E4F-41FE-A05C-C52BC58C461E}|MoonflowHangfire\\MoonflowHangfire.csproj|solutionrelative:moonflowhangfire\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A99DCA0D-5E4F-41FE-A05C-C52BC58C461E}|MoonflowHangfire\\MoonflowHangfire.csproj|c:\\users\\waragon\\desktop\\moonflow_servicio\\moonflowhangfire\\moonflowhangfire\\data\\interaccionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A99DCA0D-5E4F-41FE-A05C-C52BC58C461E}|MoonflowHangfire\\MoonflowHangfire.csproj|solutionrelative:moonflowhangfire\\data\\interaccionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A99DCA0D-5E4F-41FE-A05C-C52BC58C461E}|MoonflowHangfire\\MoonflowHangfire.csproj|c:\\users\\waragon\\desktop\\moonflow_servicio\\moonflowhangfire\\moonflowhangfire\\data\\dbconnectionprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A99DCA0D-5E4F-41FE-A05C-C52BC58C461E}|MoonflowHangfire\\MoonflowHangfire.csproj|solutionrelative:moonflowhangfire\\data\\dbconnectionprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\waragon\\Desktop\\MoonFlow_Servicio\\MoonflowHangfire\\MoonflowHangfire\\appsettings.json",
+              "RelativeDocumentMoniker": "MoonflowHangfire\\appsettings.json",
+              "ToolTip": "C:\\Users\\waragon\\Desktop\\MoonFlow_Servicio\\MoonflowHangfire\\MoonflowHangfire\\appsettings.json",
+              "RelativeToolTip": "MoonflowHangfire\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T16:00:45.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InteraccionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\waragon\\Desktop\\MoonFlow_Servicio\\MoonflowHangfire\\MoonflowHangfire\\Data\\InteraccionRepository.cs",
+              "RelativeDocumentMoniker": "MoonflowHangfire\\Data\\InteraccionRepository.cs",
+              "ToolTip": "C:\\Users\\waragon\\Desktop\\MoonFlow_Servicio\\MoonflowHangfire\\MoonflowHangfire\\Data\\InteraccionRepository.cs",
+              "RelativeToolTip": "MoonflowHangfire\\Data\\InteraccionRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwHUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:33:30.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbConnectionProvider.cs",
+              "DocumentMoniker": "C:\\Users\\waragon\\Desktop\\MoonFlow_Servicio\\MoonflowHangfire\\MoonflowHangfire\\Data\\DbConnectionProvider.cs",
+              "RelativeDocumentMoniker": "MoonflowHangfire\\Data\\DbConnectionProvider.cs",
+              "ToolTip": "C:\\Users\\waragon\\Desktop\\MoonFlow_Servicio\\MoonflowHangfire\\MoonflowHangfire\\Data\\DbConnectionProvider.cs",
+              "RelativeToolTip": "MoonflowHangfire\\Data\\DbConnectionProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:33:16.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\waragon\\Desktop\\MoonFlow_Servicio\\MoonflowHangfire\\MoonflowHangfire\\Program.cs",
+              "RelativeDocumentMoniker": "MoonflowHangfire\\Program.cs",
+              "ToolTip": "C:\\Users\\waragon\\Desktop\\MoonFlow_Servicio\\MoonflowHangfire\\MoonflowHangfire\\Program.cs",
+              "RelativeToolTip": "MoonflowHangfire\\Program.cs",
+              "ViewState": "AgIAAAIAAADg/////z8lwBAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T01:03:07.272Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
